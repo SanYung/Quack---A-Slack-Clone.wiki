@@ -1,6 +1,6 @@
 # Postgres Database Schema
 
-```### users```
+## ```users```
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
@@ -16,7 +16,7 @@
 * index on session_token, unique: true
 
 
-```### posts```
+## ```posts```
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
@@ -30,7 +30,7 @@
 * author_id references users
 * index on author_id
 
-```### channels```
+## ```channels```
 | column name | data type  | details               |
 |-------------|------------|-----------------------|
 | id          | integer    | not null, primary key |
@@ -38,7 +38,7 @@
 | created_at  | created_at | not null              |
 | updated_at  | datetime   | not null              |
 
-```### comments```
+## ```comments```
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
