@@ -26,4 +26,4 @@ Users cannot see private channels unless shared with them<br>
 6. Search Users <br>
 Users can search for other users through text to see that user's profile<br>
 
-7. Production README (04/13/2018, 0.5 days)<br>
+7. Production README <br>
