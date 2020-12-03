@@ -1,21 +1,22 @@
+## HTML
+* Get/StaticPagesController#root
 
-users
+## API Endpoints
+```users```
+* GET /api/users - returns the user information for the User Search feature
+* POST /api/users - sign up
 
-GET /api/users - returns the user information of displayed chirps and for the User Search feature
-POST /api/users - sign up
-session
+```session```
+* POST /api/session - log in
+* DELETE /api/session - log out
 
-POST /api/session - log in
-DELETE /api/session - log out
-chirps
+```channels```
+* GET /api/channels - returns relevant channel (filtered by data/params)
+* GET /api/channel/:id - returns channel
+* POST /api/channel - creates a channel
+* PATCH /api/channel/:id - edit a channel
+* DELETE /api/channel/:id - remove a channel
 
-GET /api/chirps - returns relevant chirps (filtered by data/params)
-GET /api/chirps/:id - returns chirp
-POST /api/chirps - creates a chirp
-PATCH /api/chirps/:id - edit a chirp
-DELETE /api/chirps/:id - remove a chirp
-likes
-
-POST /api/chirps/:chirp_id/likes - like a chirp
-DELETE /api/chirps/:chirp_id/likes - unlike a chirp
-Note: likes does not include a GET route because we will have these routes render the api/chirps/show.json.jbuilder
+```likes```
+* POST /api/channel/: channel_id/likes - like a channel
+* DELETE /api/channel/: channel_id/likes - unlike a channel
