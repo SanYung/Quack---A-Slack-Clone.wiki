@@ -7,3 +7,6 @@
 * /homepage
   * ChannelIndex
     * ChannelIndexItem
+  * MessageIndex
+    * MessageIndexItem
+
