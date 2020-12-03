@@ -1,9 +1,9 @@
 * /
   * splash
 * /login
-* * sessionForm
+  * sessionForm
 * /signup
-* * sessionForm
+  * sessionForm
 * /homepage
-* * ChannelIndex
-* * * ChannelIndexItem
+  * ChannelIndex
+    * ChannelIndexItem
