@@ -1,5 +1,5 @@
 * /
-* * splash
+> * splash
 * /login
 * * sessionForm
 * /signup
