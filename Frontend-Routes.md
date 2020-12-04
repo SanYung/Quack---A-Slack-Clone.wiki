@@ -6,7 +6,7 @@
   * ```sessionForm```
 * ```/homepage```
   * ```ChannelIndex```
-    * ```ChannelIndexItem```
+    * ```Channels/:channelId```
   * ```MessageIndex```
-    * ```MessageIndexItem```
+    * ```Messages/MessageId```
 
