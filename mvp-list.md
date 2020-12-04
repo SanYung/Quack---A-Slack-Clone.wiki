@@ -12,7 +12,7 @@ Users that are logged in can see all channels<br>
 Users can create channels<br>
 Users can view channels<br>
 
-4. Posts (12/11/2020)2 days<br>  
+4. Posts (12/11/2020)2 days<br>
 Logged in users can create posts<br>
 Users can view other posts<br>
 Logged in users can edit existing posts<br>
