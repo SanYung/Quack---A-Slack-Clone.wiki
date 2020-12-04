@@ -1,7 +1,7 @@
 ```
 {
   entities: {
-    comments: {
+    posts: {
       1: {
         id: 1,
         body: "hi everyone",
