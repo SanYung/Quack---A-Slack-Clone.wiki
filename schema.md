@@ -15,5 +15,29 @@
 * index on email, unique: true
 * index on session_token, unique: true
 
+## ```channels```
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| title       | text      | not null              |
+| user_id     | integer   | not null, foreign key |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
 
+* user_id references users
+* index on user_id
 
+## ```posts```
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| message     | text      | not null              |
+| user_id     | integer   | not null, foreign key |
+| channel_id  | integer   | not null, foreign key |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+
+* user_id references users
+* index on user_id
+* channel_id references channels
+* index on channel_id
