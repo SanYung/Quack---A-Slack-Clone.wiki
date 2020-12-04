@@ -17,6 +17,11 @@
 * PATCH /api/channel/:id - edit a channel
 * DELETE /api/channel/:id - remove a channel
 
-### ```likes```
-* POST /api/channel/: channel_id/likes - like a channel
-* DELETE /api/channel/: channel_id/likes - unlike a channel
+### ```posts```
+* GET /api/posts - returns relevant post (filtered by data/params)
+* GET /api/post/:id - returns post
+* POST /api/post - creates a post
+* PATCH /api/post/:id - edit a post
+* DELETE /api/post/:id - remove a post
+
+
