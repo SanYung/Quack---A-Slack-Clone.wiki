@@ -4,9 +4,10 @@
   * ```sessionForm```
 * ```/signup```
   * ```sessionForm```
-* ```/homepage```
-  * ```ChannelIndex```
-    * ```Channels/:channelId```
-  * ```MessageIndex```
-    * ```Messages/MessageId```
+* ```/client```
+  * ```NavBar Component```
+     * ```ChannelIndex```
+  * ```/client/channels/:channelId```
+     * ```MessageIndex```
+  
 
