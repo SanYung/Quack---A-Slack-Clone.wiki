@@ -18,8 +18,6 @@
 * DELETE /api/channel/:id - remove a channel
 
 ### ```posts```
-* GET /api/posts - returns relevant post (filtered by data/params)
-* GET /api/post/:id - returns post
 * POST /api/post - creates a post
 * PATCH /api/post/:id - edit a post
 * DELETE /api/post/:id - remove a post
