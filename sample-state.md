@@ -18,19 +18,19 @@
         id: 1,
         body: "hey programmers",
         authorId: 11,
-        channel_id: 1
+        channelId: 1
       },
       2: {
         id: 2,
         body: "Javascript was created in just 10 days",
         authorId: 25,
-        channel_id: 2
+        channelId: 2
       },
       3: {
         id: 3,
         body: "cats are cool",
         authorId: 25,
-        channel_id: 1
+        channelId: 1
       }
     },
     users: {
@@ -52,7 +52,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    postform: ["posts body cannot be blank"],
+    postForm: ["posts body cannot be blank"],
   },
   session: { currentUserId: 25 }
 }
