@@ -17,19 +17,19 @@
       1: {
         id: 1,
         body: "hey programmers",
-        authorId: 11,
+        userId: 11,
         channelId: 1
       },
       2: {
         id: 2,
         body: "Javascript was created in just 10 days",
-        authorId: 25,
+        userId: 25,
         channelId: 2
       },
       3: {
         id: 3,
         body: "cats are cool",
-        authorId: 25,
+        userId: 25,
         channelId: 1
       }
     },
