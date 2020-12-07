@@ -26,12 +26,13 @@
 
 * user_id references users
 * index on user_id
+* index on title, unique: true
 
 ## ```posts```
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| message     | text      | not null              |
+| body        | text      | not null              |
 | user_id     | integer   | not null, foreign key |
 | channel_id  | integer   | not null, foreign key |
 | created_at  | datetime  | not null              |
