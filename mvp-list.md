@@ -1,4 +1,4 @@
-chat , a slack clone, is a communication application that allows teams to communicate with one another 
+Quack , a slack clone, is a communication application that allows teams to communicate with one another, share funny tidbits, work better together!
 
 ### 1. Hosting on Heroku (12/08/2020)
 
