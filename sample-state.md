@@ -5,12 +5,12 @@
         1: {
           id: 1,
           title: "App Academy Sep SF",
-          user_id: 1
+          userId: 1
         },
         2: {
           id: 2,
           title: "Fun Facts"
-          user_id: 2
+          userId: 2
         }
     },
     posts: {
