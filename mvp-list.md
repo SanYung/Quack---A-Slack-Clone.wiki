@@ -11,12 +11,12 @@ Quack , a slack clone, is a communication application that allows teams to share
 * Users that are logged in can see all channels<br>
 * Users can create channels<br>
 * Users can view channels<br>
+* Users can edit channels<br>
+* Users can delete channels<br>
 
 ### 4. Posts (12/11/2020)2 days<br>
 * Logged in users can create posts<br>
 * Users can view other posts<br>
-* Logged in users can edit existing posts<br>
-* Logged in users can respond to posts <br>
 
 ### 5. Action Cable (12/13/2020)2 days<br>
 * Logged in users can see live posts<br>
